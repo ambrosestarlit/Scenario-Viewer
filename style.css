@@ -22,6 +22,8 @@ body {
   font-family: 'JKMaru', 'Helvetica Neue', sans-serif;
   background-color: var(--bg);
   color: var(--text);
+  overflow-x: hidden; /* 横スクロールを無効化 */
+
 }
 
 header {
@@ -41,7 +43,7 @@ header {
 }
 
 textarea {
-  width: 100%;
+  width: 95%;
   height: 100px;
   border-radius: 12px;
   border: 1px solid var(--choco);
@@ -65,12 +67,15 @@ button:hover {
 }
 
 .viewer {
-  padding: 1rem;
-  max-height: 80vh;
   overflow-y: auto;
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
+  overflow-x: hidden; /* 横スクロールを防ぐ */
+  word-wrap: break-word; /* 長い単語も折り返す */
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 1rem;
+  padding-left: 1.2rem;
+  padding-right: 1.2rem;
+
 }
 
 .viewer::-webkit-scrollbar {

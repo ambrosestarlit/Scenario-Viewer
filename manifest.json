@@ -1,0 +1,20 @@
+{
+  "name": "シナリオビューワー",
+  "short_name": "シナリオ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fffaf5",
+  "theme_color": "#5c3a21",
+  "icons": [
+    {
+      "src": "images/bear-icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/bear-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>シナリオビューワー</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#5c3a21" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="apple-touch-icon" href="images/bear-icon.png" />
+
+</head>
+<body>
+ <header id="headerToggle">
+  <h1>
+    <img src="./images/bear-icon.png" alt="くまアイコン" class="title-icon" />
+    シナリオビューワー
+  </h1>
+</header>
+
+<main>
+  <section class="input-area" id="inputArea">
+    <!-- ファイル選択と読み込みUI -->
+    <label for="fileInput">📂 ファイルを選択:</label>
+    <input type="file" id="fileInput" accept=".txt" />
+    <textarea id="textInput" placeholder="ここにテキストを貼り付けてもOK！"></textarea>
+    <button id="loadButton">読み込む</button>
+  </section>
+
+  <section id="viewer" class="viewer"></section>
+</main>
+
+
+  
+
+  <script src="main.js"></script>
+</body>
+</html>

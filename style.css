@@ -108,8 +108,8 @@ button:hover {
 
 
 .title-icon {
-  width: 60px;
-  height: 60px;
+  width: 40px;
+  height: 40px;
   vertical-align: middle;
   margin-right: 0.5rem;
   border-radius: 8px;
@@ -126,4 +126,12 @@ button:hover {
   opacity: 0;
   padding: 0;
   margin: 0;
+}
+
+header h1 {
+  font-size: 1.8rem; /* ← お好みで調整してね */
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
 }
